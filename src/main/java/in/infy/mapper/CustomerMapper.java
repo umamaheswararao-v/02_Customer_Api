@@ -10,6 +10,7 @@ public class CustomerMapper {
     private static ModelMapper mapper;
     public static CustomerDto convertToDto(CustomerEntity customerEntity){
         return mapper.map(customerEntity,CustomerDto.class);
+
     }
     public static CustomerEntity convertToEntity(CustomerDto customerDto){
         return mapper.map(customerDto,CustomerEntity.class);

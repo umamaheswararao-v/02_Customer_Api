@@ -7,6 +7,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 
 public class ShippingAddrMapper {
     @Autowired
+
     private static ModelMapper mapper;
     public static ShippingAddressEntity convertToEntity(ShippingAddrDto shippingAddrDto){
         return mapper.map(shippingAddrDto,ShippingAddressEntity.class);

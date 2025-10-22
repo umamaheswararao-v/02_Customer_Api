@@ -9,6 +9,7 @@ import org.springframework.stereotype.Service;
 public class EmailService {
     private JavaMailSender mailSender;
 
+
     public boolean sendEmail(String subject, String body, String to){
         try {
             MimeMessage mimeMessage = mailSender.createMimeMessage();

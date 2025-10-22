@@ -17,6 +17,7 @@ public class ShippingAddressEntity {
     private String city;
     private String state;
     private String zipcode;
+
     private String addrType;
     private String deleteSw;
     @ManyToOne

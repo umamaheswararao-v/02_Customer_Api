@@ -73,6 +73,8 @@ public class CustomerServiceImpl implements CustomerService{
         CustomerEntity savedCustomer = customerRepository.save(customerEntity);
         return CustomerMapper.convertToDto(savedCustomer);
 
+
+
     }
     private String generateRandomPwd(int pwdLength){
         Random random = new Random();

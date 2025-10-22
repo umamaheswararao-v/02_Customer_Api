@@ -9,4 +9,5 @@ public interface AddressService {
     public ShippingAddrDto getAddress(Integer addrId);
     public List<ShippingAddrDto> getCustomerAddress(Integer customerId);
     public boolean deleteAddress(Integer addrId);
+
 }

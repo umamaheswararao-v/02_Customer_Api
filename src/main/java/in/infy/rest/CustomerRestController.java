@@ -87,7 +87,9 @@ public class CustomerRestController {
          in.infy.dto.CustomerDto updateCustomer =customerService.updateCustomer(customerDto);
         if (updateCustomer!=null){
             response.setStatus(200);
+
             response.setMsg("customer updated");
+
             response.setData(updateCustomer);
 
             return new ResponseEntity<>(response, HttpStatus.OK);

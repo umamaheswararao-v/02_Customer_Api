@@ -12,4 +12,5 @@ public class ShippingAddrDto {
     private String zipCode;
     private String addrType;
     private String deleteSw;
+
 }

@@ -10,4 +10,5 @@ import java.util.List;
 public interface ShippingAddressRepository extends JpaRepository<ShippingAddressEntity,Integer> {
     // select * from shipping_addr where customer_id = ? and delete_sw=?
     public List<ShippingAddressEntity> findByCustomerCustomerIdAndDeleteSw(Integer customerId, String deleteSw);
+
 }
